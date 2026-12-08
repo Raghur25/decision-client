@@ -1,0 +1,10 @@
+[project]
+name = "decision-client"
+version = "0.1.0"
+description = "Client for the hosted LiquidAI/d1 decision service (System One route)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
